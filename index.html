@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reshab's</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-button">Home</a></li>
+                <li><a href="#about" class="nav-button">About me</a></li>
+                <li><a href="#portfolio" class="nav-button">Portfolio</a></li>
+                <li><a href="#contact" class="nav-button">Contact</a></li>
+                <li><a href="#" id="header-instagram-link" target="_blank" class="instagram-icon"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 id="hero-title">
+                    <span class="initial-r special-r">R</span><span class="full-text">ESHAB'S PHOTOVERSE</span>
+                </h1>
+                <p id="hero-subtitle">Your moments , our pixels . </p>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <img src="" alt="A photo of Reshab Chowbey" class="profile-photo" id="profile-photo"> 
+                <div class="about-text">
+                    <h2 class="section-heading" id="about-title">About Me</h2>
+                    <p id="about-text-content">Hi, this is Reshab Chowbey and welcome to Reshab's Photoverse. Here we see beyond the lens. Our passion is preserving the authentic story and emotion of your most important days, from the electric energy of a live concert to the intimate moments of a wedding.
+
+Our style blends documentary storytelling with a cinematic eye. We focus on the candid, unscripted beauty of your event to create a collection of rich, warm, and timeless images—an investment in memories you will relive for a lifetime.
+
+Your story deserves to be told with artistry. Let's create something beautiful together</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-grid">
+            <h2 class="section-heading">Portfolio</h2>
+            <div id="gallery-container" class="gallery"></div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-heading">Contact Us</h2>
+            <p class="contact-subtitle">We'd love to hear from you. Let's create something beautiful together.</p>
+            <div id="contact-links-container" class="contact-links"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Reshab Chowbey Photography. All Rights Reserved.</p>
+    </footer>
+    
+<div id="lightbox" class="lightbox-overlay">
+    <div id="lightbox-progress-container"></div>
+    <span class="lightbox-close">&times;</span>
+    <button class="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next">&#10095;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Portfolio Image">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
